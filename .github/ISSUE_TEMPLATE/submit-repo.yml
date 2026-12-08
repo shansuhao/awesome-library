@@ -1,0 +1,71 @@
+name: 🚀 推荐开源项目入馆
+description: 向 Awesome Library 推荐一个值得长期收藏与参考的优秀开源仓库
+title: "[推荐入馆] owner/repo"
+labels: ["triage", "submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！请尽量客观填写 **「做什么的」** 与 **「有什么用」**，馆长会依据 [`CURATION_RULES.md`](../../blob/main/CURATION_RULES.md) 快速分拣并收录。
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub 仓库地址
+      description: 请填写完整的上游原仓 URL（非 Fork 链接）
+      placeholder: "https://github.com/owner/repo"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 推荐书架分类
+      description: 选择最匹配的书架；若没有合适的，请选择「建议新增分类」并在备注说明
+      options:
+        - "1. 图形学与游戏开发"
+        - "2. Windows 桌面与系统编程"
+        - "3. 动手造轮子与 AI 工程"
+        - "4. 算法与数据结构"
+        - "5. 计算机专业课程与资料"
+        - "6. 编程语言范例集"
+        - "建议新增分类"
+    validations:
+      required: true
+
+  - type: input
+    id: what_it_does
+    attributes:
+      label: 做什么的（核心定位）
+      description: 用 1 句话客观说明这个项目的本质
+      placeholder: "例如：微软官方维护的 Windows 经典桌面 API 完整示例合集"
+    validations:
+      required: true
+
+  - type: textarea
+    id: why_useful
+    attributes:
+      label: 有什么用（核心价值与适用场景）
+      description: 它能解决什么痛点？适合在什么场景下查阅或复用？
+      placeholder: "例如：开发 Win32/Direct2D/Shell 桌面程序时可直接查官方标准写法，少踩底层 API 坑"
+    validations:
+      required: true
+
+  - type: input
+    id: tags
+    attributes:
+      label: 建议技术标签（选填）
+      description: 1–3 个关键词，用逗号分隔
+      placeholder: "例如：C++, DirectX 12, 图形学"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前自查
+      options:
+        - label: 我已确认该仓库目前可公开访问且包含清晰的 README
+          required: true
+        - label: 我已搜索 README.md，确认本馆尚未收录该项目
+          required: true

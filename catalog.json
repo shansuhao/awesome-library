@@ -1,0 +1,203 @@
+{
+  "version": "2.0.0",
+  "updated_at": "2026-12-08",
+  "description": "Awesome Library — Personal & Open-Source GitHub Repository Catalog",
+  "heat_tiers": {
+    "phenomenal": { "label": "🔥🔥🔥 现象级", "min_stars": 30000 },
+    "hot": { "label": "🔥🔥 高热", "min_stars": 5000 },
+    "featured": { "label": "🔥 精选", "min_stars": 1000 },
+    "niche": { "label": "🌱 小众实用", "min_stars": 0 }
+  },
+  "categories": [
+    {
+      "id": "graphics-gamedev",
+      "name": "图形学与游戏开发",
+      "items": [
+        {
+          "repo": "d3dcoder/d3d12book",
+          "url": "https://github.com/d3dcoder/d3d12book",
+          "readme_url": "https://github.com/d3dcoder/d3d12book#readme",
+          "default_branch": "master",
+          "language": "C++",
+          "heat_tier": "featured",
+          "stars_snapshot": 1733,
+          "forks_snapshot": 642,
+          "last_pushed": "2024-08-09",
+          "tags": ["C++", "DirectX 12", "图形学"],
+          "what_it_does": "《Introduction to 3D Game Programming with DirectX 12》（龙书）官方配套源码仓库",
+          "why_useful": "学习现代图形管线、DX12 渲染器搭建、着色器与 PBR 实战的权威代码对照库"
+        },
+        {
+          "repo": "electronicarts/CnC_Remastered_Collection",
+          "url": "https://github.com/electronicarts/CnC_Remastered_Collection",
+          "readme_url": "https://github.com/electronicarts/CnC_Remastered_Collection#readme",
+          "default_branch": "master",
+          "language": "C++",
+          "heat_tier": "hot",
+          "stars_snapshot": 21365,
+          "forks_snapshot": 5452,
+          "last_pushed": "2025-01-16",
+          "tags": ["C++", "RTS", "游戏源码"],
+          "what_it_does": "EA 官方开源的《命令与征服：重制版》底层核心代码",
+          "why_useful": "研读工业级经典 RTS 游戏架构、帧同步/寻路/单位状态机与 Mod 开发机制的稀缺一线源码"
+        }
+      ]
+    },
+    {
+      "id": "windows-desktop",
+      "name": "Windows 桌面与系统编程",
+      "items": [
+        {
+          "repo": "microsoft/Windows-classic-samples",
+          "url": "https://github.com/microsoft/Windows-classic-samples",
+          "readme_url": "https://github.com/microsoft/Windows-classic-samples#readme",
+          "default_branch": "main",
+          "language": "C++",
+          "heat_tier": "hot",
+          "stars_snapshot": 5698,
+          "forks_snapshot": 3286,
+          "last_pushed": "2026-09-03",
+          "tags": ["C++", "Win32", "Windows"],
+          "what_it_does": "微软官方维护的 Windows 经典桌面 API 完整示例合集",
+          "why_useful": "开发 Windows 原生桌面应用时，可直接查阅 Win32、Direct2D、DWM、Shell 交互与系统钩子的官方标准写法"
+        }
+      ]
+    },
+    {
+      "id": "build-and-ai",
+      "name": "动手造轮子与 AI 工程",
+      "items": [
+        {
+          "repo": "codecrafters-io/build-your-own-x",
+          "url": "https://github.com/codecrafters-io/build-your-own-x",
+          "readme_url": "https://github.com/codecrafters-io/build-your-own-x#readme",
+          "default_branch": "master",
+          "language": "Markdown",
+          "heat_tier": "phenomenal",
+          "stars_snapshot": 568099,
+          "forks_snapshot": 53064,
+          "last_pushed": "2026-11-19",
+          "tags": ["造轮子", "系统原理", "实战"],
+          "what_it_does": "汇总从零手写数据库、操作系统、游戏引擎、编译器、Git、Docker 等经典系统的教程",
+          "why_useful": "打破只会调 API 的瓶颈，通过亲手复刻底层轮子深入掌握计算机系统与架构本质"
+        },
+        {
+          "repo": "dipakkr/awesome-ai-engineering",
+          "url": "https://github.com/dipakkr/awesome-ai-engineering",
+          "readme_url": "https://github.com/dipakkr/awesome-ai-engineering#readme",
+          "default_branch": "master",
+          "language": "Markdown",
+          "heat_tier": "hot",
+          "stars_snapshot": 22695,
+          "forks_snapshot": 4888,
+          "last_pushed": "2026-10-21",
+          "tags": ["AI", "Agent", "MCP", "RAG"],
+          "what_it_does": "面向生产级 AI 工程的资源导航（涵盖 LLM、RAG、AI Agents、MCP、微调与评估；原名 A-to-Z-Resources-for-Students）",
+          "why_useful": "快速检索 AI 工程技术栈、学习路线、开源框架与评测工具，省去全网翻找资料的时间"
+        }
+      ]
+    },
+    {
+      "id": "algorithms-ds",
+      "name": "算法与数据结构",
+      "items": [
+        {
+          "repo": "labuladong/fucking-algorithm",
+          "url": "https://github.com/labuladong/fucking-algorithm",
+          "readme_url": "https://github.com/labuladong/fucking-algorithm#readme",
+          "default_branch": "master",
+          "language": "Markdown",
+          "heat_tier": "phenomenal",
+          "stars_snapshot": 136131,
+          "forks_snapshot": 23483,
+          "last_pushed": "2026-10-18",
+          "tags": ["算法", "LeetCode", "面试"],
+          "what_it_does": "系统化总结 LeetCode 高频算法思维框架与解题套路的开源教程",
+          "why_useful": "备战算法面试与刷题提效，建立动态规划、回溯、二叉树、滑动窗口等通用解题模板"
+        },
+        {
+          "repo": "Apprentice-lb/Data-Structures-and-Algorithm-Analysis-in-C",
+          "url": "https://github.com/Apprentice-lb/Data-Structures-and-Algorithm-Analysis-in-C",
+          "readme_url": "https://github.com/Apprentice-lb/Data-Structures-and-Algorithm-Analysis-in-C#readme",
+          "default_branch": "master",
+          "language": "C",
+          "heat_tier": "niche",
+          "stars_snapshot": 0,
+          "forks_snapshot": 39,
+          "last_pushed": "2019-11-27",
+          "tags": ["C", "数据结构", "教材习题"],
+          "what_it_does": "经典教材《数据结构与算法分析：C 语言描述（第 2 版）》课后习题解答",
+          "why_useful": "精读经典数据结构教材时作为 C 语言实现参考与思路核对"
+        }
+      ]
+    },
+    {
+      "id": "cs-courses",
+      "name": "计算机专业课程与资料",
+      "items": [
+        {
+          "repo": "PKUanonym/REKCARC-TSC-UHT",
+          "url": "https://github.com/PKUanonym/REKCARC-TSC-UHT",
+          "readme_url": "https://github.com/PKUanonym/REKCARC-TSC-UHT#readme",
+          "default_branch": "master",
+          "language": "HTML",
+          "heat_tier": "phenomenal",
+          "stars_snapshot": 38159,
+          "forks_snapshot": 7846,
+          "last_pushed": "2026-11-15",
+          "tags": ["CS课程", "清华", "知识库"],
+          "what_it_does": "清华大学计算机系核心课程攻略、实验指导与参考资料汇总",
+          "why_useful": "自学或补强操作系统、编译原理、计算机网络、体系结构等 CS 核心专业课的一站式参考库"
+        },
+        {
+          "repo": "lib-pku/libpku",
+          "url": "https://github.com/lib-pku/libpku",
+          "readme_url": "https://github.com/lib-pku/libpku#readme",
+          "default_branch": "master",
+          "language": "TeX",
+          "heat_tier": "phenomenal",
+          "stars_snapshot": 34211,
+          "forks_snapshot": 8160,
+          "last_pushed": "2022-01-05",
+          "tags": ["CS课程", "北大", "知识库"],
+          "what_it_does": "北京大学相关课程讲义、笔记与资料民间整理库",
+          "why_useful": "查阅高校计算机与数理基础课程讲义、笔记和复习提纲"
+        }
+      ]
+    },
+    {
+      "id": "language-examples",
+      "name": "编程语言范例集",
+      "items": [
+        {
+          "repo": "geekcomputers/Python",
+          "url": "https://github.com/geekcomputers/Python",
+          "readme_url": "https://github.com/geekcomputers/Python#readme",
+          "default_branch": "master",
+          "language": "Python",
+          "heat_tier": "phenomenal",
+          "stars_snapshot": 35533,
+          "forks_snapshot": 12928,
+          "last_pushed": "2026-11-30",
+          "tags": ["Python", "脚本", "示例"],
+          "what_it_does": "收录数百个日常自动化与实用小工具的 Python 脚本示例集合",
+          "why_useful": "写脚本时快速查找现成代码片段（文件批处理、网络小工具、自动化任务等）"
+        },
+        {
+          "repo": "Mzzopublic/C",
+          "url": "https://github.com/Mzzopublic/C",
+          "readme_url": "https://github.com/Mzzopublic/C#readme",
+          "default_branch": "master",
+          "language": "C",
+          "heat_tier": "featured",
+          "stars_snapshot": 4518,
+          "forks_snapshot": 1655,
+          "last_pushed": "2024-03-03",
+          "tags": ["C", "基础", "练习"],
+          "what_it_does": "C 语言基础语法与典型练习题代码合集",
+          "why_useful": "C 语言入门巩固、指针与内存基础练习参考"
+        }
+      ]
+    }
+  ]
+}
